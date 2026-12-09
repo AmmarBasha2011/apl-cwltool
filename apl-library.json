@@ -1,20 +1,20 @@
 {
-  "name": "cwltool",
-  "package": "cwltool",
-  "version": "1.0.0",
-  "title": "مكتبة cwltool — مكتبة cwltool للغة APL للغة APL",
-  "description": "مكتبة cwltool للغة APL. كلمات عربية للغة APL تلف حزمة cwltool.",
-  "entry": "cwltool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cwltool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cwltool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cwltool"
+ "name": "cwltool",
+ "package": "cwltool",
+ "version": "1.0.0",
+ "title": "مكتبة cwltool للغة APL",
+ "description": "مكتبة cwltool للغة APL. كلمات عربية للغة APL تلف حزمة cwltool.",
+ "entry": "cwltool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cwltool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cwltool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cwltool"
 }
