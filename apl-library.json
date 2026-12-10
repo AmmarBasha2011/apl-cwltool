@@ -3,7 +3,7 @@
  "package": "cwltool",
  "version": "1.0.0",
  "title": "مكتبة cwltool للغة APL",
- "description": "مكتبة cwltool للغة APL. كلمات عربية للغة APL تلف حزمة cwltool.",
+ "description": "تنفيذ سير عمل CWL بأسماء عربية: وسائط سطر الأوامر وإجراءات الملفات.",
  "entry": "cwltool_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
